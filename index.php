@@ -116,13 +116,15 @@
                 <label for="theme-switch" class="switch-label"></label>
               </header>
               <h1>Greetings, I'm Clark Wakil</h1>
-              <p class="title">Visionary Web Developer and Ecommerce Architect</p>
+              <h2>Sovereign Individual from the lost Tribe of Shabazz</h2>
+              <p class="title">Visionary Web Developer, Ecommerce Architect, and Quantitative Trader</p>
               <p>I stand at the intersection of technical mastery and entrepreneurial innovation, crafting digital ecosystems that empower businesses to thrive in competitive marketplaces.  As a seasoned WordPress Developer, I transform abstract ideas into dynamic, user-centric websites that serve as cornerstones for brand growth.  I specialize in translating visions into fully functional digital experiences.</p>
               <p>Beyond web development, I've pioneered strategies in multi-platform arbitrage, demonstrating an uncanny ability to identify and exploit pricing disparities across global marketplaces.  Operating as a "valuation gap hunter," I've developed proprietary methodologies for real-time price monitoring, inventory optimization, and cross-border logistics coordination.  This innovative approach enabled the scaling of high-margin product lines by capitalizing on regional demand imbalances and supplier pricing inconsistencies.  Through advanced data analytics and algorithmic pricing models, I've  consistently delivered triple-digit ROI for ecommerce ventures, proving that strategic market positioning can unlock hidden revenue streams even in saturated industries.</p>
-              <p>My career embodies the synergy between coding proficiency and commercial acumen, consistently delivering solutions where technology meets profitability. Whether constructing conversion-optimized WordPress sites, executing precision arbitrage strategies, or revolutionizing dropshipping operations.  I operate with a singular mission: to create digital advantage through innovation, automation, and relentless focus on client success.</p>
+              <p>Also I'm a disciplined market analyst with a background in developing and deploying high-standard algorithmic trading strategies. Expert in utilizing Pine Script version 6 and advanced technical indicators to identify market inefficiencies and automate execution through brokerage APIs. Proficient in rigorous risk management, quantitative backtesting, and the management of both personal and proprietary capital. Combines technical proficiency in infrastructure optimization with the emotional resilience required to navigate high-volatility financial environments.</p>
+              <p>My career embodies the synergy between coding proficiency and commercial acumen, consistently delivering solutions where technology meets profitability. Whether constructing conversion-optimized WordPress sites, executing precision arbitrage strategies, enhancing backtested trading strategies, or revolutionizing dropshipping operations.  I operate with a singular mission: to create digital advantage through innovation, automation, and relentless focus on client success.</p>
               <p>
-                <a class="animatelink" target="_blank" href="https://twitter.com/clarka77">Twitter</a>&nbsp;
-                <a class="animatelink" target="_blank" href="https://www.linkedin.com/in/clarka2">Linkedin</a>
+                <a class="animatelink" target="_blank" href="https://github.com/clarka77">GitHub</a>&nbsp;
+                <a class="animatelink" target="_blank" href="https://codepen.io/clarka77">CodePen</a>
               </p>
               <div class="copyright">
                 Copyright &copy;2025 - <script>document.write(new Date().getFullYear());</script> All rights reserved | <a href="https://www.frameworklessmovement.org/" target="_blank">Frameworkless Movement</a> | Hand coded by Clark Wakil

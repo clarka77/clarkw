@@ -20,8 +20,6 @@
 /* SOCIAL */
 
 	GitHub:      https://github.com/clarka77
-	Linkedin:    https://www.linkedin.com/in/clarka2
-	Twitter:     https://x.com/clarka77
 	CodePen:     https://codepen.io/clarka77
 
 /* META */

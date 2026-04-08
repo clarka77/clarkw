@@ -149,8 +149,8 @@
               </form>
               <br><br>
               <p>
-                <a class="animatelink" target="_blank" href="https://twitter.com/clarka77">Twitter</a>&nbsp;
-                <a class="animatelink" target="_blank" href="https://www.linkedin.com/in/clarka2">Linkedin</a>
+                <a class="animatelink" target="_blank" href="https://github.com/clarka77">GitHub</a>&nbsp;
+                <a class="animatelink" target="_blank" href="https://codepen.io/clarka77">CodePen</a>
               </p>
               <div class="copyright">
                 Copyright &copy;2025 - <script>document.write(new Date().getFullYear());</script> All rights reserved | <a href="https://www.frameworklessmovement.org/" target="_blank">Frameworkless Movement</a> | Hand coded by Clark Wakil

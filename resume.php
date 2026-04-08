@@ -116,6 +116,16 @@
               </header>
               <a href="index.php" class="home-button"><img src ="images/home.svg" alt="home page icon" width="32" height="32"></a>
               <h1>Experience</h1>
+              <p class="title">Intra-day Trading, Independent Quantitative Research</p>
+              <p class="date">Jul 2026 - Present</p>
+              <ul>
+                <li>Developed and backtested a robust trading framework to validate strategy performance against historical market data.</li>
+                <li>Managed a multi-asset portfolio, maintaining strict capital allocation and risk-to-reward ratios.</li>
+                <li>Demonstrated high-level technical proficiency by integrating TradingView scripts with brokerage APIs for automated order execution.</li>
+                <li>Maintained a 100% adherence rate to a comprehensive risk management protocol, including the use of hard stops and position sizing.</li>
+                <li>Navigated funding requirements for both personal brokerage accounts and proprietary trading firm evaluations through disciplined capital growth.</li>
+                <li>Documented all trading activity in a detailed journal, performing weekly quantitative audits to identify and correct performance bottlenecks.</li>
+              </ul>
               <p class="title">Marketplace Seller, Always Online</p>
               <p class="date">Feb 2025 - Present</p>
               <ul>
@@ -153,8 +163,8 @@
               <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="ad1cc559-2f17-46dc-bda3-25e4b74c3522" data-share-badge-host="https://www.credly.com"></div>
               <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
               <p>
-                <a class="animatelink" target="_blank" href="https://twitter.com/clarka77">Twitter</a>&nbsp;
-                <a class="animatelink" target="_blank" href="https://www.linkedin.com/in/clarka2">Linkedin</a>
+                <a class="animatelink" target="_blank" href="https://github.com/clarka77">GitHub</a>&nbsp;
+                <a class="animatelink" target="_blank" href="https://codepen.io/clarka77">CodePen</a>
               </p>
               <div class="copyright">
                 Copyright &copy;2025 - <script>document.write(new Date().getFullYear());</script> All rights reserved | <a href="https://www.frameworklessmovement.org/" target="_blank">Frameworkless Movement</a> | Hand coded by Clark Wakil
