@@ -158,10 +158,13 @@
               <p class="date">2023</p>
               <p><strong>JavaScript Algorithms and Data Structres Developer Certification</strong></p>
               <p>Verify Certification <a class="link" target="_blank" href="https://www.freecodecamp.org/certification/clarka77/javascript-algorithms-and-data-structures">here</a></p>
-              <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c12f6844-dff7-4d93-9405-4f53e0a485b5" data-share-badge-host="https://www.credly.com"></div>
-              <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-              <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="ad1cc559-2f17-46dc-bda3-25e4b74c3522" data-share-badge-host="https://www.credly.com"></div>
-              <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+              <div>
+              	<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c12f6844-dff7-4d93-9405-4f53e0a485b5" data-share-badge-host="https://www.credly.com"></div>
+               	<script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="ad1cc559-2f17-46dc-bda3-25e4b74c3522" data-share-badge-host="https://www.credly.com"></div>
+                <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+                <a target="_blank" href="https://freelancersunion.org/resources/black-freelancers-web-directory/"><img src="https://assets.freelancersunion.org/static/images/member-badge.ec82f86413ea.svg" alt="Proud member of Freelancers Union" height="250" width="250" style="position:relative; top:-20px; max-width:250px"></a>
+              </div>
               <p>
                 <a class="animatelink" target="_blank" href="https://github.com/clarka77">GitHub</a>&nbsp;
                 <a class="animatelink" target="_blank" href="https://codepen.io/clarka77">CodePen</a>
